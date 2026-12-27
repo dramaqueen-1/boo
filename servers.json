@@ -1,5 +1,12 @@
 {
   "name": "germany",
   "server": "185.140.12.166:7700",
-  "fingerprint": "aae01f39df0028d087dd0f308d52f1082456f7543124583a5479dac00b077ddc"
+  "fingerprint": "aae01f39df0028d087dd0f308d52f1082456f7543124583a5479dac00b077ddc",
+  "servers": [
+    {
+      "name": "germany 2",
+      "server": "91.92.225.68:7700",
+      "fingerprint": "01987d3e9d0a8ad4415b4623935193b1f675ba08b0baa6ad84d61440a9fa2de7"
+    }
+  ]
 }
